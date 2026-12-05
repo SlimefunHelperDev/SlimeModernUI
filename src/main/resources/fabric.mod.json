@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "slime-modern-ui",
+  "version": "${version}",
+  "name": "Slime Modern UI",
+  "description": "A ModernUI themed floating-window ClickGui for SlimefunHelper.",
+  "authors": [
+    "matl114"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "slimefunhelper": [
+      "me.matl114.slimemodernui.SlimePlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.1 <=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "slimefunhelper": ">=1.2.2.1"
+  }
+}

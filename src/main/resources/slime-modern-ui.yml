@@ -1,0 +1,7 @@
+modern-ui:
+  flavor: MOCHA
+  accent: MAUVE
+  corner-radius: 10
+  panel-opacity: 0.96
+  window-width: 190
+  window-gap: 12
