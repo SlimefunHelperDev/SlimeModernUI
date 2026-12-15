@@ -64,7 +64,7 @@ public final class ModernUiModule extends BaseModule {
     }
 
     @Override
-    public <W> void unregisterAll() {
+    public void unregisterAll() {
         if (style != null) {
             ClickGuiStyles.unregister(style);
             style = null;
